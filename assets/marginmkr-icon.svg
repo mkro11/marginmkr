@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" shape-rendering="geometricPrecision" role="img" aria-label="MarginMkr">
+  <rect width="1024" height="1024" fill="#111110"/>
+  <g transform="translate(132, 132) scale(3.8)">
+    <path d="M96.000 10.309 A8.000 8.000 0 0 1 104.000 10.309 L175.674 51.691 A8.000 8.000 0 0 1 179.674 58.619 L179.674 141.381 A8.000 8.000 0 0 1 175.674 148.309 L104.000 189.691 A8.000 8.000 0 0 1 96.000 189.691 L24.326 148.309 A8.000 8.000 0 0 1 20.326 141.381 L20.326 58.619 A8.000 8.000 0 0 1 24.326 51.691 Z" fill="#166534"/>
+  <rect x="48" y="138" width="104" height="10" rx="2" fill="#F6F3EC"/>
+  <rect x="52" y="96" width="24" height="36" rx="2" fill="#F6F3EC" fill-opacity="0.72"/>
+  <rect x="88" y="74" width="24" height="58" rx="2" fill="#F6F3EC" fill-opacity="0.88"/>
+  <rect x="124" y="50" width="24" height="82" rx="2" fill="#F6F3EC"/>
+  <path d="M52 84 L88 64 L124 44" fill="none" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

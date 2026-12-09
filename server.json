@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.marginmkr/mcp",
+  "title": "MarginMkr \u2014 Ecommerce Fee, Tariff & Unit-Margin Auditor",
+  "description": "Fee-cliff and unit-economics math for US ecommerce: SaaS, payments, payroll, tariffs, marketplaces.",
+  "version": "2.0.0",
+  "websiteUrl": "https://marginmkr.com",
+  "repository": {
+    "url": "https://github.com/mkro11/marginmkr",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/marginmkr/main/assets/marginmkr-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "2048x2048"
+      ]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/mkro11/marginmkr/main/assets/marginmkr-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.marginmkr.com/mcp"
+    }
+  ]
+}
